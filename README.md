@@ -320,6 +320,8 @@ Gmail 机器人 @gmailbot
 
 下载twitter视频 @twittervid_bot
 
+[Cyber Collector](https://t.me/cybercollectorbot) - 下载TikTok（无水印）、Instagram、YouTube、X/Twitter、Facebook视频 @cybercollectorbot
+
 SciHub免费论文 @scihubot
 
 从apkdl.in下载安卓apk安装包 @apkdl_bot
